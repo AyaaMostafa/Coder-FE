@@ -1,0 +1,12 @@
+<nav class="navbar">
+  <div class="logo-container mb-2">
+    <img src="assets/RTL-LOGO_AR.png" alt="Remain Medical Group" class="logo" />
+    <div class="logo-text">
+      <p>{{ 'NAVBAR.SUBTITLE' | translate }}</p>
+    </div>
+  </div>
+  <div class="lang-buttons">
+    <button class="btn" [class.active]="currentLang === 'en'" (click)="switchLang('en')">English</button>
+    <button class="btn" [class.active]="currentLang === 'ar'" (click)="switchLang('ar')">العربية</button>
+  </div>
+</nav>

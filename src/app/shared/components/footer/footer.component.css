@@ -1,0 +1,76 @@
+.app-footer {
+    background: linear-gradient(90deg, #223567 0%, #33447a 100%);
+    border-top: 3px solid #33447a;
+    padding: 20px;
+    text-align: center;
+    font-family: 'Tajawal', sans-serif;
+    color: #fff;
+    z-index: 1000;
+    margin-top: auto;
+    box-shadow: 0 -4px 15px rgba(34, 53, 103, 0.15);
+        margin: 0 -8px;
+    margin-bottom: -8px;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-bottom: 6px;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Alignment based on document or footer direction */
+.app-footer[dir="rtl"] .footer-content {
+    text-align: right;
+}
+
+.app-footer[dir="ltr"] .footer-content {
+    text-align: left;
+}
+
+.footer-text {
+    flex: 1;
+    min-width: 220px;
+}
+
+.footer-text h3 {
+    color: #fff;
+    font-size: 1rem;
+    margin: 0 0 4px;
+    font-weight: 700;
+}
+
+.footer-text p {
+    color: #bfc8e0;
+    font-size: 0.85rem;
+    margin: 0;
+}
+
+.footer-qr {
+    flex: 0 0 auto;
+    text-align: center;
+}
+
+.footer-qr img {
+    width: 200px;
+    height: 100px;
+    border-radius: 6px;
+    margin-bottom: 4px;
+}
+
+.footer-qr p {
+    color: #bfc8e0;
+    font-size: 0.8rem;
+    margin: 0;
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(51, 68, 122, 0.3);
+    padding-top: 4px;
+    font-size: 0.75rem;
+    color: #bfc8e0;
+}

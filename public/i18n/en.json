@@ -1,0 +1,40 @@
+{
+    "NAVBAR": {
+        "TITLE": "Code Generator",
+        "SUBTITLE": "Professional SQL Code Generation"
+    },
+    "FOOTER": {
+        "TITLE": "Code Generator Platform",
+        "SUBTITLE": "Simplifying development with intelligent code generation",
+        "SCAN_CODE": "Scan for more information",
+        "COPYRIGHT": "© 2024 Code Generator. All rights reserved."
+    },
+    "LANDING": {
+        "TITLE": "Code Type Generator",
+        "SUBTITLE": "Create and manage your SQL code types with ease",
+        "SUCCESS_MESSAGE": "Code type generated successfully!",
+        "FORM_TITLE": "Create New Code Type",
+        "FORM_DESCRIPTION": "Fill in the details below to generate a new code type entry",
+        "CODE_TYPE_CODE": "Code Type Code",
+        "CODE_TYPE_CODE_PLACEHOLDER": "Enter unique code (e.g., CT001)",
+        "NAME_AR": "Arabic Name",
+        "NAME_AR_PLACEHOLDER": "Enter Arabic name",
+        "NAME_EN": "English Name",
+        "NAME_EN_PLACEHOLDER": "Enter English name",
+        "DESCRIPTION_AR": "Arabic Description",
+        "DESCRIPTION_AR_PLACEHOLDER": "Enter optional Arabic description",
+        "DESCRIPTION_EN": "English Description",
+        "DESCRIPTION_EN_PLACEHOLDER": "Enter optional English description",
+        "IS_ACTIVE": "Active Status",
+        "CREATED_BY": "Created By",
+        "CREATED_BY_PLACEHOLDER": "Enter your name",
+        "GENERATE_CODE": "Save Code",
+        "RESET": "Reset Form",
+        "GENERATED_CODES": "Generated Code Types",
+        "EXPORT_SQL": "Export",
+        "DESCRIPTION": "Description",
+        "STATUS": "Status",
+        "ACTIVE": "Active",
+        "INACTIVE": "Inactive"
+    }   
+}

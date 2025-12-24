@@ -1,0 +1,40 @@
+{
+    "NAVBAR": {
+        "TITLE": "مولد الأكواد",
+        "SUBTITLE": "توليد أكواد SQL احترافية"
+    },
+    "FOOTER": {
+        "TITLE": "منصة مولد الأكواد",
+        "SUBTITLE": "تبسيط التطوير من خلال توليد الأكواد الذكية",
+        "SCAN_CODE": "امسح للمزيد من المعلومات",
+        "COPYRIGHT": "© 2024 مولد الأكواد. جميع الحقوق محفوظة."
+    },
+    "LANDING": {
+        "TITLE": "مولد نوع الكود",
+        "SUBTITLE": "إنشاء وإدارة أنواع أكواد SQL الخاصة بك بسهولة",
+        "SUCCESS_MESSAGE": "تم إنشاء نوع الكود بنجاح!",
+        "FORM_TITLE": "إنشاء نوع كود جديد",
+        "FORM_DESCRIPTION": "املأ التفاصيل أدناه لإنشاء إدخال نوع كود جديد",
+        "CODE_TYPE_CODE": "كود نوع الكود",
+        "CODE_TYPE_CODE_PLACEHOLDER": "أدخل كود فريد (مثال: CT001)",
+        "NAME_AR": "الاسم بالعربية",
+        "NAME_AR_PLACEHOLDER": "أدخل الاسم بالعربية",
+        "NAME_EN": "الاسم بالإنجليزية",
+        "NAME_EN_PLACEHOLDER": "أدخل الاسم بالإنجليزية",
+        "DESCRIPTION_AR": "الوصف بالعربية",
+        "DESCRIPTION_AR_PLACEHOLDER": "أدخل الوصف الاختياري بالعربية",
+        "DESCRIPTION_EN": "الوصف بالإنجليزية",
+        "DESCRIPTION_EN_PLACEHOLDER": "أدخل الوصف الاختياري بالإنجليزية",
+        "IS_ACTIVE": "الحالة النشطة",
+        "CREATED_BY": "أنشئ بواسطة",
+        "CREATED_BY_PLACEHOLDER": "أدخل اسمك",
+        "GENERATE_CODE": "حفظ الكود",
+        "RESET": "إعادة تعيين النموذج",
+        "GENERATED_CODES": "أنواع الأكواد المُنشأة",
+        "EXPORT_SQL": "تصدير ",
+        "DESCRIPTION": "الوصف",
+        "STATUS": "الحالة",
+        "ACTIVE": "نشط",
+        "INACTIVE": "غير نشط"
+    }
+}
